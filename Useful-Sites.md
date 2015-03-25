@@ -1,0 +1,1 @@
+1. [All about new yii2 active records](http://www.sitepoint.com/yii-2-0-activerecord-explained/)
